@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testng-results ignored="0" total="1" passed="1" failed="0" skipped="0">
+  <reporter-output>
+  </reporter-output>
+  <suite started-at="2025-10-22T12:45:15 GST" name="Suite" finished-at="2025-10-22T12:45:22 GST" duration-ms="7429">
+    <groups>
+    </groups>
+    <test started-at="2025-10-22T12:45:15 GST" name="Test" finished-at="2025-10-22T12:45:22 GST" duration-ms="7429">
+      <class name="demoproject.LoginPageTest">
+        <test-method is-config="true" signature="beforeMethod()[pri:0, instance:demoproject.LoginPageTest@1aafa419]" started-at="2025-10-22T12:45:15 GST" name="beforeMethod" finished-at="2025-10-22T12:45:22 GST" duration-ms="6645" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- beforeMethod -->
+        <test-method signature="verifyInvalidPassword()[pri:0, instance:demoproject.LoginPageTest@1aafa419]" started-at="2025-10-22T12:45:22 GST" name="verifyInvalidPassword" finished-at="2025-10-22T12:45:22 GST" duration-ms="740" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- verifyInvalidPassword -->
+        <test-method is-config="true" signature="afterMethod()[pri:0, instance:demoproject.LoginPageTest@1aafa419]" started-at="2025-10-22T12:45:22 GST" name="afterMethod" finished-at="2025-10-22T12:45:22 GST" duration-ms="2" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- afterMethod -->
+      </class> <!-- demoproject.LoginPageTest -->
+    </test> <!-- Test -->
+  </suite> <!-- Suite -->
+</testng-results>

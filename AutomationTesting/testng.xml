@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+<suite name="Suite">
+	<test thread-count="5" name="Test">
+		<parameter name="userName" value="carol"></parameter>
+		<parameter name="password" value="1q2w3e4r"></parameter>
+		<classes>
+			<class name="demoproject.LoginPageTest">
+				<methods>
+					<include name="verifyInvalidPassword"></include>
+				</methods>
+			</class>
+		</classes>
+	</test> <!--
+	Test -->
+</suite> <!--
+Suite -->
+
+
+<!--Exclude to exclude that particular method and run the  & include to specify the particular method-->
+<!--thread count Multiple methods are running to avoid overlapping we use thread count.Default value is 5-->
+<!--Via this XML file we provide the parameters or methods to be executed-->
+<!-- Parameters passed via XML after providing the parameters annotation in login page-->
+<!-- Values provided inside the parameter tag for "name" is taken from parameters annotation -->
+<!-- when Passing Parameters we can run via XML only[IMPORTANT!!!!!]-->
